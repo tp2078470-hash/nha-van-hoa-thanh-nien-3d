@@ -344,3 +344,8 @@ body:not(.gon) .bang,body:not(.gon) .bang.bmon{max-height:calc(var(--vh) - 290px
 .bgpu{position:fixed;left:50%;top:84px;transform:translateX(-50%);width:min(430px,calc(100vw - 32px));padding:14px 16px 14px;background:var(--nen2);border-radius:var(--sen) var(--r) var(--r) var(--r);z-index:6}
 .bgpu p{color:#c6d7e6;font-size:13px;line-height:1.5;margin:0 0 7px}.bgpu b{color:#fff;font-size:14px}.bgpu .nut{margin-top:4px}
 .bang p.qi{color:#9fb6c9;font-size:12px;line-height:1.45;margin:-2px 0 8px}
+
+/* máy yếu: bảng nền đặc hơn thay cho lớp làm mờ phía sau, đỡ tốn card đồ họa */
+.nhe{--nen:rgba(9,24,43,.87)}.nhe .tam{backdrop-filter:none;-webkit-backdrop-filter:none}
+/* chụm hai ngón trúng nút hay bảng: không phóng to cả trang, vì phóng rồi thì chụm trên hình không thu lại được; ô nhập chữ 16 px để iPhone, iPad không tự phóng to */
+html{touch-action:pan-x pan-y}@media(pointer:coarse){input[type=search],input[type=date],select{font-size:16px}}
