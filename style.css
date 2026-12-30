@@ -139,12 +139,11 @@ input::placeholder{color:#9db3c7}select option{background:#0f2540}
 /* phụ trợ */
 .tin{left:50%;top:82px;transform:translate(-50%,-8px);padding:9px 17px;border-radius:999px;font-weight:500;opacity:0;transition:.25s;pointer-events:none!important;background:var(--nen2);max-width:92vw;text-align:center}
 .tin.on{opacity:1;transform:translate(-50%,0)}
-.tho{inset:0;display:grid;place-items:center;pointer-events:none!important}.tho div{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 38% 32%,rgba(255,226,180,.95),rgba(255,166,61,.62) 45%,rgba(255,120,40,.12) 72%,transparent);transform:scale(.45);display:grid;place-items:center}.tho span{position:absolute;margin-top:330px;font-size:24px;font-weight:300;text-shadow:0 1px 14px rgba(4,12,24,.95)}
 .goc{left:50%;bottom:158px;transform:translateX(-50%);display:flex;gap:10px;align-items:center;padding:7px 8px 7px 15px;border-radius:999px;white-space:nowrap}
 .goc b{font-weight:600;font-variant-numeric:tabular-nums}
 .tm{left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 16px 16px;border-radius:var(--r) var(--r) var(--sen) var(--r);background:var(--nen2);width:282px}
 .tm .so{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:9px}.tm .so button{height:42px;border-radius:50%;width:42px;border:1px solid var(--vien);font-weight:600;font-variant-numeric:tabular-nums;justify-self:center}.tm .so button:hover{border-color:var(--duoc);color:var(--duoc)}.tm .so button[aria-current=true]{background:var(--duoc);color:#1b1204}
-.can{width:118px;height:118px;border-radius:50%;left:26px;bottom:26px;border:1px solid var(--vien);background:rgba(9,24,43,.42);touch-action:none}.can i{position:absolute;left:35px;top:35px;width:48px;height:48px;border-radius:50%;background:rgba(237,244,250,.85)}
+.can{width:118px;height:118px;border-radius:50%;left:26px;bottom:26px;border:1px solid var(--vien);background:rgba(9,24,43,.42);touch-action:none}.can.chay{border-color:#ffa63d;box-shadow:0 0 0 3px rgba(255,166,61,.28)}.can i{position:absolute;left:35px;top:35px;width:48px;height:48px;border-radius:50%;background:rgba(237,244,250,.85)}
 .lai{right:22px;bottom:26px;display:flex;gap:10px;touch-action:none}.lai button{width:66px;height:66px;border-radius:50%;background:rgba(9,24,43,.55);border:1px solid var(--vien);font-weight:600;font-size:12.5px;touch-action:none}
 .chup{position:fixed;inset:0;display:grid;place-items:end center;padding-bottom:40px;z-index:9;pointer-events:none}.chup div{padding:10px 20px;border-radius:999px;background:var(--nen2)}
 .hien{position:fixed;right:18px;bottom:18px;z-index:6;opacity:0;visibility:hidden;transition:opacity .2s}.trong .hien{opacity:.8;visibility:visible}
